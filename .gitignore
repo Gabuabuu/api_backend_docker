@@ -1,0 +1,5 @@
+node_modules
+src/config/database.js
+src/database/migrations/package.json
+package-lock.json
+package.json
